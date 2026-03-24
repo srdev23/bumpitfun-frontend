@@ -1,0 +1,28 @@
+{
+    "username": "skh",
+    "email": "test1@gmail.com",
+    "password": "$2b$10$jX.U3U0MF/GmZ5WFXGMbOOoWok9IMWqrZh779FbB9Xv89gNWx8H5S",
+    "credits": 25,
+    "wallets": [
+        {
+            "id": 0,
+            "address": "6aGAZwZPpuMp8cUwZFURhzc5at8zG7bWqC9KfmPq3GDT",
+            "balance": 2.5
+        },
+        {
+            "id": 1,
+            "address": "6aGAZwZPpuMp8cUwZFURhzc5at8zG7bWqC9KfmPq3GDT",
+            "balance": 2.5
+        },
+        {
+            "id": 2,
+            "address": "6aGAZwZPpuMp8cUwZFURhzc5at8zG7bWqC9KfmPq3GDT",
+            "balance": 2.5
+        },
+        {
+            "id": 3,
+            "address": "6aGAZwZPpuMp8cUwZFURhzc5at8zG7bWqC9KfmPq3GDT",
+            "balance": 2.5
+        }
+    ]
+}

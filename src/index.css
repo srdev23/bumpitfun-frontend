@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+input:focus {
+  outline: none;
+}
+@layer base {
+  body {
+  }
+}
+@layer utilities {
+  .overflow-hidden-scrollbar::-webkit-scrollbar {
+    display: none;
+    /* Hide scrollbar for Chrome, Safari, and Opera */
+  }
+
+  .overflow-hidden-scrollbar {
+    -ms-overflow-style: none;
+    /* Hide scrollbar for IE and Edge */
+    scrollbar-width: none;
+    /* Hide scrollbar for Firefox */
+  }
+}
+
+:root {
+  --textColor: #AEB7C0;
+  --textWhiteColor: rgb(2, 6, 23);
+  --textRvWhiteColor: #ffffff;
+  --textGrayColor: rgb(2, 6, 23);
+  --primary: #1A222C;
+  --secondary: #24303F;
+  --third: #37404F;
+  --input: #313D4A;
+  --input-hover: rgb(84, 138, 189);
+  --cardBg: #ffffff;
+  --cardHoverBg: #ffffff;
+  --selectBtnBg: #e5e7eb;
+  --selectBlackBtnBg: #000000;
+  --border: #42557a;
+
+  --yesBg: #e9f7ef;
+  --yesHoverBg: #22c55e;
+  --yesBtnText: #27ae60;
+
+  --noBg: #fdeeee;
+  --noHoverBg: #f97316;
+  --noBtnText: #e95c1c;
+  --btnColor: #2563eb;
+
+  --btnHoverColor: #2563eb;
+  --selBtnHoverColor: #f9fafb;
+  --selBtnHoverTextColor: #000000;
+
+  --searchHover: #f3f4f6;
+
+  --footerBg: #701a75;
+}
